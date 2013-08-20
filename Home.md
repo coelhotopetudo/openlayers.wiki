@@ -1,4 +1,6 @@
-Welcome to the openlayers wiki!
+Bem-vindo(a) a wiki sobre OpenLayers!
+
+[Consegi Oficina](OficinaConsegi)
 
 Links
 * [Oficial](http://www.openlayers.org)
