@@ -1,6 +1,12 @@
 Bem-vindo(a) a wiki sobre OpenLayers!
 
-[Consegi Oficina](OficinaConsegi)
+[mapa mental utilizado pelo coelhotopetudo em um curso que ministrou](https://raw.githubusercontent.com/alissoncoelhodemorais/openlayers/master/olfla.mm)
+
+[Em um curso coloquei algum material aqui](https://github.com/alissoncoelhodemorais/openlayers)
+
+[Alguns links úteis](https://github.com/alissoncoelhodemorais/openlayers/wiki/Links-%C3%BAteis)
+
+[Vídeo de uma palestra que o coelhotopetudo ministrou sobre OpenLayers com GeoServer](http://assiste.serpro.gov.br/cisl/openlayers.html)
 
 Links
 * [Oficial](http://www.openlayers.org)
