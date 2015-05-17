@@ -2,7 +2,7 @@ Bem-vindo(a) a wiki sobre OpenLayers!
 
 [mapa mental utilizado pelo coelhotopetudo em um curso que ministrou](https://raw.githubusercontent.com/alissoncoelhodemorais/openlayers/master/olfla.mm)
 
-[Em um curso coloquei algum material aqui](https://github.com/alissoncoelhodemorais/openlayers)
+[Material que o coelhotopetudo utilizou em um curso](https://github.com/alissoncoelhodemorais/openlayers)
 
 [Alguns links úteis](https://github.com/alissoncoelhodemorais/openlayers/wiki/Links-%C3%BAteis)
 
